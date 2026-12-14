@@ -1,0 +1,1766 @@
+[
+  {
+    "name": "Apple AirPods Max Silver",
+    "brand": "Apple",
+    "category": "Electronics",
+    "price": 44900,
+    "mrp": 62399,
+    "stock": 12,
+    "images": [
+      "/products/apple-airpods-max-silver-0.webp"
+    ],
+    "specs": {
+      "Type": "over-ear headphones",
+      "Weight": "2 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "electronics",
+      "over-ear headphones"
+    ],
+    "description": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation. Experience immersive sound in style.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "sampleReviews": [
+      {
+        "rating": 5,
+        "comment": "Excellent quality!"
+      },
+      {
+        "rating": 4,
+        "comment": "Very happy with my purchase!"
+      },
+      {
+        "rating": 4,
+        "comment": "Would buy again!"
+      }
+    ]
+  },
+  {
+    "name": "Apple Watch Series 4 Gold",
+    "brand": "Apple",
+    "category": "Electronics",
+    "price": 16990,
+    "mrp": 22699,
+    "stock": 13,
+    "images": [
+      "/products/apple-watch-series-4-gold-0.webp",
+      "/products/apple-watch-series-4-gold-1.webp",
+      "/products/apple-watch-series-4-gold-2.webp"
+    ],
+    "specs": {
+      "Type": "smartwatches",
+      "Weight": "6 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "electronics",
+      "smartwatches"
+    ],
+    "description": "The Apple Watch Series 4 in Gold is a stylish and advanced smartwatch with features like heart rate monitoring, fitness tracking, and a beautiful Retina display.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 3,
+        "comment": "Very unhappy with my purchase!"
+      },
+      {
+        "rating": 4,
+        "comment": "Fast shipping!"
+      },
+      {
+        "rating": 4,
+        "comment": "Would buy again!"
+      }
+    ]
+  },
+  {
+    "name": "Amazon Echo Plus",
+    "brand": "Amazon",
+    "category": "Electronics",
+    "price": 7499,
+    "mrp": 9699,
+    "stock": 14,
+    "images": [
+      "/products/amazon-echo-plus-0.webp",
+      "/products/amazon-echo-plus-1.webp"
+    ],
+    "specs": {
+      "Type": "smart speakers",
+      "Weight": "5 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "electronics",
+      "smart speakers"
+    ],
+    "description": "The Amazon Echo Plus is a smart speaker with built-in Alexa voice control. It features premium sound quality and serves as a hub for controlling smart home devices.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 2,
+        "comment": "Would not recommend!"
+      },
+      {
+        "rating": 3,
+        "comment": "Very disappointed!"
+      },
+      {
+        "rating": 4,
+        "comment": "Fast shipping!"
+      }
+    ]
+  },
+  {
+    "name": "Apple Airpods",
+    "brand": "Apple",
+    "category": "Electronics",
+    "price": 10990,
+    "mrp": 13599,
+    "stock": 15,
+    "images": [
+      "/products/apple-airpods-0.webp",
+      "/products/apple-airpods-1.webp",
+      "/products/apple-airpods-2.webp"
+    ],
+    "specs": {
+      "Type": "wireless earphones",
+      "Weight": "4 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "electronics",
+      "wireless earphones"
+    ],
+    "description": "The Apple Airpods offer a seamless wireless audio experience. With easy pairing, high-quality sound, and Siri integration, they are perfect for on-the-go listening.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 3,
+        "comment": "Would not buy again!"
+      },
+      {
+        "rating": 5,
+        "comment": "Great product!"
+      },
+      {
+        "rating": 4,
+        "comment": "Excellent quality!"
+      }
+    ]
+  },
+  {
+    "name": "Apple HomePod Mini Cosmic Grey",
+    "brand": "Apple",
+    "category": "Electronics",
+    "price": 8990,
+    "mrp": 10799,
+    "stock": 16,
+    "images": [
+      "/products/apple-homepod-mini-cosmic-grey-0.webp"
+    ],
+    "specs": {
+      "Type": "smart speakers",
+      "Weight": "10 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "electronics",
+      "smart speakers"
+    ],
+    "description": "The Apple HomePod Mini in Cosmic Grey is a compact smart speaker that delivers impressive audio and integrates seamlessly with the Apple ecosystem for a smart home experience.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "sampleReviews": [
+      {
+        "rating": 5,
+        "comment": "Great product!"
+      },
+      {
+        "rating": 3,
+        "comment": "Would not buy again!"
+      },
+      {
+        "rating": 4,
+        "comment": "Very pleased!"
+      }
+    ]
+  },
+  {
+    "name": "Beats Flex Wireless Earphones",
+    "brand": "Beats",
+    "category": "Electronics",
+    "price": 3999,
+    "mrp": 5599,
+    "stock": 17,
+    "images": [
+      "/products/beats-flex-wireless-earphones-0.webp"
+    ],
+    "specs": {
+      "Type": "wireless earphones",
+      "Weight": "8 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "electronics",
+      "wireless earphones"
+    ],
+    "description": "The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience. With magnetic earbuds and up to 12 hours of battery life, they are ideal for everyday use.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 2,
+        "comment": "Disappointing product!"
+      },
+      {
+        "rating": 5,
+        "comment": "Very pleased!"
+      },
+      {
+        "rating": 2,
+        "comment": "Not worth the price!"
+      }
+    ]
+  },
+  {
+    "name": "iPhone 13 Pro",
+    "brand": "Apple",
+    "category": "Electronics",
+    "price": 59900,
+    "mrp": 79899,
+    "stock": 3,
+    "images": [
+      "/products/iphone-13-pro-0.webp",
+      "/products/iphone-13-pro-1.webp",
+      "/products/iphone-13-pro-2.webp"
+    ],
+    "specs": {
+      "Type": "apple",
+      "Weight": "8 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "smartphones",
+      "apple"
+    ],
+    "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 5,
+        "comment": "Would buy again!"
+      },
+      {
+        "rating": 3,
+        "comment": "Not worth the price!"
+      },
+      {
+        "rating": 5,
+        "comment": "Very satisfied!"
+      }
+    ]
+  },
+  {
+    "name": "Samsung Galaxy Tab S8 Plus Grey",
+    "brand": "Samsung",
+    "category": "Electronics",
+    "price": 42999,
+    "mrp": 55199,
+    "stock": 19,
+    "images": [
+      "/products/samsung-galaxy-tab-s8-plus-grey-0.webp",
+      "/products/samsung-galaxy-tab-s8-plus-grey-1.webp",
+      "/products/samsung-galaxy-tab-s8-plus-grey-2.webp"
+    ],
+    "specs": {
+      "Type": "tablets",
+      "Weight": "1 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "electronics",
+      "tablets"
+    ],
+    "description": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED display, powerful processor, and S Pen support, it's ideal for productivity and entertainment.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 5,
+        "comment": "Highly impressed!"
+      },
+      {
+        "rating": 2,
+        "comment": "Disappointing product!"
+      },
+      {
+        "rating": 2,
+        "comment": "Very disappointed!"
+      }
+    ]
+  },
+  {
+    "name": "Puma Future Rider Trainers",
+    "brand": "Puma",
+    "category": "Fashion",
+    "price": 3899,
+    "mrp": 4899,
+    "stock": 20,
+    "images": [
+      "/products/puma-future-rider-trainers-0.webp",
+      "/products/puma-future-rider-trainers-1.webp",
+      "/products/puma-future-rider-trainers-2.webp"
+    ],
+    "specs": {
+      "Type": "casual shoes",
+      "Weight": "6 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "footwear",
+      "casual shoes"
+    ],
+    "description": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these trainers provide a fashionable and comfortable option for everyday use.",
+    "warranty": "30 days",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "sampleReviews": [
+      {
+        "rating": 5,
+        "comment": "Highly impressed!"
+      },
+      {
+        "rating": 1,
+        "comment": "Very disappointed!"
+      },
+      {
+        "rating": 5,
+        "comment": "Very pleased!"
+      }
+    ]
+  },
+  {
+    "name": "Nike Air Jordan 1 Red And Black",
+    "brand": "Nike",
+    "category": "Fashion",
+    "price": 8499,
+    "mrp": 10199,
+    "stock": 21,
+    "images": [
+      "/products/nike-air-jordan-1-red-and-black-0.webp",
+      "/products/nike-air-jordan-1-red-and-black-1.webp",
+      "/products/nike-air-jordan-1-red-and-black-2.webp"
+    ],
+    "specs": {
+      "Type": "athletic shoes",
+      "Weight": "3 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "footwear",
+      "athletic shoes"
+    ],
+    "description": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes.",
+    "warranty": "30 days",
+    "eco": [
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 5,
+        "comment": "Highly impressed!"
+      },
+      {
+        "rating": 4,
+        "comment": "Very happy with my purchase!"
+      },
+      {
+        "rating": 1,
+        "comment": "Waste of money!"
+      }
+    ]
+  },
+  {
+    "name": "Man Plaid Shirt",
+    "brand": "Classic Wear",
+    "category": "Fashion",
+    "price": 1499,
+    "mrp": 2099,
+    "stock": 22,
+    "images": [
+      "/products/man-plaid-shirt-0.webp",
+      "/products/man-plaid-shirt-1.webp",
+      "/products/man-plaid-shirt-2.webp"
+    ],
+    "specs": {
+      "Type": "men's shirts",
+      "Weight": "3 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "clothing",
+      "men's shirts"
+    ],
+    "description": "The Man Plaid Shirt is a timeless and versatile men's shirt with a classic plaid pattern. Its comfortable fit and casual style make it a wardrobe essential for various occasions.",
+    "warranty": "30 days",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 3,
+        "comment": "Disappointing product!"
+      },
+      {
+        "rating": 4,
+        "comment": "Awesome product!"
+      },
+      {
+        "rating": 2,
+        "comment": "Very disappointed!"
+      }
+    ]
+  },
+  {
+    "name": "Blue & Black Check Shirt",
+    "brand": "Fashion Trends",
+    "category": "Fashion",
+    "price": 1199,
+    "mrp": 1599,
+    "stock": 23,
+    "images": [
+      "/products/blue-black-check-shirt-0.webp",
+      "/products/blue-black-check-shirt-1.webp",
+      "/products/blue-black-check-shirt-2.webp"
+    ],
+    "specs": {
+      "Type": "men's shirts",
+      "Weight": "4 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "clothing",
+      "men's shirts"
+    ],
+    "description": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions.",
+    "warranty": "30 days",
+    "eco": [
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 1,
+        "comment": "Waste of money!"
+      },
+      {
+        "rating": 5,
+        "comment": "Very satisfied!"
+      },
+      {
+        "rating": 4,
+        "comment": "Fast shipping!"
+      }
+    ]
+  },
+  {
+    "name": "Gray Dress",
+    "brand": "Threadline",
+    "category": "Fashion",
+    "price": 1799,
+    "mrp": 2399,
+    "stock": 24,
+    "images": [
+      "/products/gray-dress-0.webp",
+      "/products/gray-dress-1.webp",
+      "/products/gray-dress-2.webp"
+    ],
+    "specs": {
+      "Type": "dresses",
+      "Weight": "1 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "clothing",
+      "dresses"
+    ],
+    "description": "The Gray Dress is a versatile and chic option for various occasions. With a neutral gray color, it can be dressed up or down, making it a wardrobe staple for any fashion-forward individual.",
+    "warranty": "30 days",
+    "eco": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "sampleReviews": [
+      {
+        "rating": 5,
+        "comment": "Highly impressed!"
+      },
+      {
+        "rating": 4,
+        "comment": "Awesome product!"
+      },
+      {
+        "rating": 5,
+        "comment": "Highly recommended!"
+      }
+    ]
+  },
+  {
+    "name": "Girl Summer Dress",
+    "brand": "Threadline",
+    "category": "Fashion",
+    "price": 1299,
+    "mrp": 1699,
+    "stock": 25,
+    "images": [
+      "/products/girl-summer-dress-0.webp",
+      "/products/girl-summer-dress-1.webp",
+      "/products/girl-summer-dress-2.webp"
+    ],
+    "specs": {
+      "Type": "girls' dresses",
+      "Weight": "5 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "clothing",
+      "girls' dresses"
+    ],
+    "description": "The Girl Summer Dress is a cute and breezy dress designed for warm weather. With playful patterns and lightweight fabric, it's perfect for keeping cool and stylish during the summer.",
+    "warranty": "30 days",
+    "eco": [
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 5,
+        "comment": "Excellent quality!"
+      },
+      {
+        "rating": 4,
+        "comment": "Great product!"
+      },
+      {
+        "rating": 4,
+        "comment": "Very satisfied!"
+      }
+    ]
+  },
+  {
+    "name": "Nike Baseball Cleats",
+    "brand": "Nike",
+    "category": "Fashion",
+    "price": 5299,
+    "mrp": 6399,
+    "stock": 26,
+    "images": [
+      "/products/nike-baseball-cleats-0.webp",
+      "/products/nike-baseball-cleats-1.webp",
+      "/products/nike-baseball-cleats-2.webp"
+    ],
+    "specs": {
+      "Type": "sports cleats",
+      "Weight": "9 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "footwear",
+      "sports cleats"
+    ],
+    "description": "Nike Baseball Cleats are designed for maximum traction and performance on the baseball field. They provide stability and support for players during games and practices.",
+    "warranty": "30 days",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 5,
+        "comment": "Would buy again!"
+      },
+      {
+        "rating": 2,
+        "comment": "Very disappointed!"
+      },
+      {
+        "rating": 3,
+        "comment": "Would not recommend!"
+      }
+    ]
+  },
+  {
+    "name": "Apple Airpower Wireless Charger",
+    "brand": "Apple",
+    "category": "Computer Accessories",
+    "price": 2999,
+    "mrp": 4199,
+    "stock": 3,
+    "images": [
+      "/products/apple-airpower-wireless-charger-0.webp"
+    ],
+    "specs": {
+      "Type": "wireless chargers",
+      "Weight": "5 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "electronics",
+      "wireless chargers"
+    ],
+    "description": "The Apple AirPower Wireless Charger provides a convenient way to charge your compatible Apple devices wirelessly. Simply place your devices on the charging mat for effortless charging.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 5,
+        "comment": "Would buy again!"
+      },
+      {
+        "rating": 4,
+        "comment": "Awesome product!"
+      },
+      {
+        "rating": 3,
+        "comment": "Not worth the price!"
+      }
+    ]
+  },
+  {
+    "name": "Apple iPhone Charger",
+    "brand": "Apple",
+    "category": "Computer Accessories",
+    "price": 1499,
+    "mrp": 1999,
+    "stock": 28,
+    "images": [
+      "/products/apple-iphone-charger-0.webp",
+      "/products/apple-iphone-charger-1.webp"
+    ],
+    "specs": {
+      "Type": "chargers",
+      "Weight": "1 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "electronics",
+      "chargers"
+    ],
+    "description": "The Apple iPhone Charger is a high-quality charger designed for fast and efficient charging of your iPhone. Ensure your device stays powered up and ready to go.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "sampleReviews": [
+      {
+        "rating": 1,
+        "comment": "Very disappointed!"
+      },
+      {
+        "rating": 5,
+        "comment": "Great product!"
+      },
+      {
+        "rating": 2,
+        "comment": "Waste of money!"
+      }
+    ]
+  },
+  {
+    "name": "Apple MagSafe Battery Pack",
+    "brand": "Apple",
+    "category": "Computer Accessories",
+    "price": 5499,
+    "mrp": 7099,
+    "stock": 29,
+    "images": [
+      "/products/apple-magsafe-battery-pack-0.webp",
+      "/products/apple-magsafe-battery-pack-1.webp"
+    ],
+    "specs": {
+      "Type": "power banks",
+      "Weight": "6 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "electronics",
+      "power banks"
+    ],
+    "description": "The Apple MagSafe Battery Pack is a portable and convenient way to add extra battery life to your MagSafe-compatible iPhone. Attach it magnetically for a secure connection.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 2,
+        "comment": "Would not recommend!"
+      },
+      {
+        "rating": 2,
+        "comment": "Not as described!"
+      },
+      {
+        "rating": 5,
+        "comment": "Fast shipping!"
+      }
+    ]
+  },
+  {
+    "name": "Monopod",
+    "brand": "TechGear",
+    "category": "Computer Accessories",
+    "price": 899,
+    "mrp": 1199,
+    "stock": 30,
+    "images": [
+      "/products/monopod-0.webp",
+      "/products/monopod-1.webp"
+    ],
+    "specs": {
+      "Type": "camera accessories",
+      "Weight": "10 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "electronics",
+      "camera accessories"
+    ],
+    "description": "The Monopod is a versatile camera accessory for stable and adjustable shooting. Perfect for capturing selfies, group photos, and videos with ease.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 1,
+        "comment": "Not worth the price!"
+      },
+      {
+        "rating": 4,
+        "comment": "Highly recommended!"
+      },
+      {
+        "rating": 5,
+        "comment": "Fast shipping!"
+      }
+    ]
+  },
+  {
+    "name": "Selfie Lamp with iPhone",
+    "brand": "GadgetMaster",
+    "category": "Computer Accessories",
+    "price": 1399,
+    "mrp": 1699,
+    "stock": 31,
+    "images": [
+      "/products/selfie-lamp-with-iphone-0.webp"
+    ],
+    "specs": {
+      "Type": "selfie accessories",
+      "Weight": "10 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "electronics",
+      "selfie accessories"
+    ],
+    "description": "The Selfie Lamp with iPhone is a portable and adjustable LED light designed to enhance your selfies and video calls. Attach it to your iPhone for well-lit photos.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 4,
+        "comment": "Highly recommended!"
+      },
+      {
+        "rating": 3,
+        "comment": "Poor quality!"
+      },
+      {
+        "rating": 4,
+        "comment": "Highly recommended!"
+      }
+    ]
+  },
+  {
+    "name": "TV Studio Camera Pedestal",
+    "brand": "ProVision",
+    "category": "Computer Accessories",
+    "price": 14999,
+    "mrp": 20899,
+    "stock": 32,
+    "images": [
+      "/products/tv-studio-camera-pedestal-0.webp"
+    ],
+    "specs": {
+      "Type": "camera accessories",
+      "Weight": "4 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "electronics",
+      "camera accessories"
+    ],
+    "description": "The TV Studio Camera Pedestal is a professional-grade camera support system for smooth and precise camera movements in a studio setting. Ideal for broadcast and production.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "sampleReviews": [
+      {
+        "rating": 3,
+        "comment": "Would not recommend!"
+      },
+      {
+        "rating": 5,
+        "comment": "Would buy again!"
+      },
+      {
+        "rating": 5,
+        "comment": "Fast shipping!"
+      }
+    ]
+  },
+  {
+    "name": "Selfie Stick Monopod",
+    "brand": "SnapTech",
+    "category": "Computer Accessories",
+    "price": 799,
+    "mrp": 1099,
+    "stock": 33,
+    "images": [
+      "/products/selfie-stick-monopod-0.webp"
+    ],
+    "specs": {
+      "Type": "selfie accessories",
+      "Weight": "2 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "electronics",
+      "selfie accessories"
+    ],
+    "description": "The Selfie Stick Monopod is a extendable and foldable device for capturing the perfect selfie or group photo. Compatible with smartphones and cameras.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 4,
+        "comment": "Great product!"
+      },
+      {
+        "rating": 4,
+        "comment": "Great product!"
+      },
+      {
+        "rating": 1,
+        "comment": "Very dissatisfied!"
+      }
+    ]
+  },
+  {
+    "name": "Boxed Blender",
+    "brand": "Hearth",
+    "category": "Home Appliances",
+    "price": 2999,
+    "mrp": 3899,
+    "stock": 34,
+    "images": [
+      "/products/boxed-blender-0.webp",
+      "/products/boxed-blender-1.webp",
+      "/products/boxed-blender-2.webp"
+    ],
+    "specs": {
+      "Type": "blenders",
+      "Weight": "1 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "kitchen appliances",
+      "blenders"
+    ],
+    "description": "The Boxed Blender is a powerful and compact blender perfect for smoothies, shakes, and more. Its convenient design and multiple functions make it a versatile kitchen appliance.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 5,
+        "comment": "Very pleased!"
+      },
+      {
+        "rating": 5,
+        "comment": "Would buy again!"
+      },
+      {
+        "rating": 5,
+        "comment": "Very happy with my purchase!"
+      }
+    ]
+  },
+  {
+    "name": "Electric Stove",
+    "brand": "Hearth",
+    "category": "Home Appliances",
+    "price": 3499,
+    "mrp": 4399,
+    "stock": 35,
+    "images": [
+      "/products/electric-stove-0.webp",
+      "/products/electric-stove-1.webp",
+      "/products/electric-stove-2.webp"
+    ],
+    "specs": {
+      "Type": "cooktops",
+      "Weight": "5 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "kitchen appliances",
+      "cooktops"
+    ],
+    "description": "The Electric Stove provides a portable and efficient cooking solution. Ideal for small kitchens or as an additional cooking surface for various culinary needs.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 1,
+        "comment": "Would not recommend!"
+      },
+      {
+        "rating": 2,
+        "comment": "Very dissatisfied!"
+      },
+      {
+        "rating": 4,
+        "comment": "Very pleased!"
+      }
+    ]
+  },
+  {
+    "name": "Hand Blender",
+    "brand": "Hearth",
+    "category": "Home Appliances",
+    "price": 1799,
+    "mrp": 2199,
+    "stock": 3,
+    "images": [
+      "/products/hand-blender-0.webp"
+    ],
+    "specs": {
+      "Type": "blenders",
+      "Weight": "5 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "kitchen appliances",
+      "blenders"
+    ],
+    "description": "The Hand Blender is a versatile kitchen appliance for blending, pureeing, and mixing. Its compact design and powerful motor make it a convenient tool for various recipes.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "sampleReviews": [
+      {
+        "rating": 5,
+        "comment": "Excellent quality!"
+      },
+      {
+        "rating": 4,
+        "comment": "Highly impressed!"
+      },
+      {
+        "rating": 1,
+        "comment": "Would not buy again!"
+      }
+    ]
+  },
+  {
+    "name": "Microwave Oven",
+    "brand": "Hearth",
+    "category": "Home Appliances",
+    "price": 8499,
+    "mrp": 11899,
+    "stock": 37,
+    "images": [
+      "/products/microwave-oven-0.webp",
+      "/products/microwave-oven-1.webp",
+      "/products/microwave-oven-2.webp"
+    ],
+    "specs": {
+      "Type": "microwaves",
+      "Weight": "9 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "kitchen appliances",
+      "microwaves"
+    ],
+    "description": "The Microwave Oven is a versatile kitchen appliance for quick and efficient cooking, reheating, and defrosting. Its compact size makes it suitable for various kitchen setups.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 3,
+        "comment": "Very dissatisfied!"
+      },
+      {
+        "rating": 4,
+        "comment": "Fast shipping!"
+      },
+      {
+        "rating": 2,
+        "comment": "Very disappointed!"
+      }
+    ]
+  },
+  {
+    "name": "Carbon Steel Wok",
+    "brand": "Hearth",
+    "category": "Home Appliances",
+    "price": 1999,
+    "mrp": 2699,
+    "stock": 38,
+    "images": [
+      "/products/carbon-steel-wok-0.webp"
+    ],
+    "specs": {
+      "Type": "woks",
+      "Weight": "2 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "cookware",
+      "woks"
+    ],
+    "description": "The Carbon Steel Wok is a versatile cooking pan suitable for stir-frying, sautéing, and deep frying. Its sturdy construction ensures even heat distribution for delicious meals.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 4,
+        "comment": "Excellent quality!"
+      },
+      {
+        "rating": 4,
+        "comment": "Highly impressed!"
+      },
+      {
+        "rating": 5,
+        "comment": "Very satisfied!"
+      }
+    ]
+  },
+  {
+    "name": "Silver Pot With Glass Cap",
+    "brand": "Hearth",
+    "category": "Home Appliances",
+    "price": 1299,
+    "mrp": 1699,
+    "stock": 39,
+    "images": [
+      "/products/silver-pot-with-glass-cap-0.webp"
+    ],
+    "specs": {
+      "Type": "pots",
+      "Weight": "7 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "cookware",
+      "pots"
+    ],
+    "description": "The Silver Pot with Glass Cap is a stylish and functional cookware item for boiling, simmering, and preparing delicious meals. Its glass cap allows you to monitor cooking progress.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 4,
+        "comment": "Great product!"
+      },
+      {
+        "rating": 4,
+        "comment": "Excellent quality!"
+      },
+      {
+        "rating": 1,
+        "comment": "Disappointing product!"
+      }
+    ]
+  },
+  {
+    "name": "Chopping Board",
+    "brand": "Hearth",
+    "category": "Home Appliances",
+    "price": 599,
+    "mrp": 799,
+    "stock": 40,
+    "images": [
+      "/products/chopping-board-0.webp"
+    ],
+    "specs": {
+      "Type": "cutting boards",
+      "Weight": "2 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "kitchen tools",
+      "cutting boards"
+    ],
+    "description": "The Chopping Board is an essential kitchen accessory for food preparation. Made from durable material, it provides a safe and hygienic surface for cutting and chopping.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "sampleReviews": [
+      {
+        "rating": 5,
+        "comment": "Great value for money!"
+      },
+      {
+        "rating": 4,
+        "comment": "Great value for money!"
+      },
+      {
+        "rating": 4,
+        "comment": "Fast shipping!"
+      }
+    ]
+  },
+  {
+    "name": "Basketball",
+    "brand": "Fieldwork",
+    "category": "Sports & Fitness",
+    "price": 1199,
+    "mrp": 1499,
+    "stock": 41,
+    "images": [
+      "/products/basketball-0.webp"
+    ],
+    "specs": {
+      "Type": "basketball",
+      "Weight": "7 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "sports equipment",
+      "basketball"
+    ],
+    "description": "The Basketball is a standard ball used in basketball games. It is designed for dribbling, shooting, and passing in the game of basketball, suitable for both indoor and outdoor play.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 5,
+        "comment": "Highly recommended!"
+      },
+      {
+        "rating": 2,
+        "comment": "Would not buy again!"
+      },
+      {
+        "rating": 4,
+        "comment": "Very satisfied!"
+      }
+    ]
+  },
+  {
+    "name": "Cricket Bat",
+    "brand": "Fieldwork",
+    "category": "Sports & Fitness",
+    "price": 2299,
+    "mrp": 3199,
+    "stock": 42,
+    "images": [
+      "/products/cricket-bat-0.webp"
+    ],
+    "specs": {
+      "Type": "cricket",
+      "Weight": "10 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "sports equipment",
+      "cricket"
+    ],
+    "description": "The Cricket Bat is an essential piece of cricket equipment used by batsmen to hit the cricket ball. It is made of wood and comes in various sizes and designs.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 5,
+        "comment": "Very satisfied!"
+      },
+      {
+        "rating": 5,
+        "comment": "Would buy again!"
+      },
+      {
+        "rating": 3,
+        "comment": "Poor quality!"
+      }
+    ]
+  },
+  {
+    "name": "Football",
+    "brand": "Fieldwork",
+    "category": "Sports & Fitness",
+    "price": 799,
+    "mrp": 1099,
+    "stock": 43,
+    "images": [
+      "/products/football-0.webp"
+    ],
+    "specs": {
+      "Type": "football",
+      "Weight": "1 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "sports equipment",
+      "football"
+    ],
+    "description": "The Football, also known as a soccer ball, is the standard ball used in the sport of football (soccer). It is designed for kicking and passing in the game.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 4,
+        "comment": "Very happy with my purchase!"
+      },
+      {
+        "rating": 2,
+        "comment": "Would not recommend!"
+      },
+      {
+        "rating": 4,
+        "comment": "Very happy with my purchase!"
+      }
+    ]
+  },
+  {
+    "name": "Tennis Racket",
+    "brand": "Fieldwork",
+    "category": "Sports & Fitness",
+    "price": 1899,
+    "mrp": 2499,
+    "stock": 44,
+    "images": [
+      "/products/tennis-racket-0.webp"
+    ],
+    "specs": {
+      "Type": "tennis",
+      "Weight": "7 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "sports equipment",
+      "tennis"
+    ],
+    "description": "The Tennis Racket is an essential piece of equipment used in the sport of tennis. It features a frame with strings and a grip, allowing players to hit the tennis ball.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "sampleReviews": [
+      {
+        "rating": 3,
+        "comment": "Poor quality!"
+      },
+      {
+        "rating": 5,
+        "comment": "Highly impressed!"
+      },
+      {
+        "rating": 5,
+        "comment": "Highly recommended!"
+      }
+    ]
+  },
+  {
+    "name": "Volleyball",
+    "brand": "Fieldwork",
+    "category": "Sports & Fitness",
+    "price": 999,
+    "mrp": 1299,
+    "stock": 3,
+    "images": [
+      "/products/volleyball-0.webp"
+    ],
+    "specs": {
+      "Type": "volleyball",
+      "Weight": "3 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "sports equipment",
+      "volleyball"
+    ],
+    "description": "The Volleyball is a standard ball used in the sport of volleyball. It is designed for passing, setting, and spiking over the net during volleyball matches.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 4,
+        "comment": "Great product!"
+      },
+      {
+        "rating": 1,
+        "comment": "Would not recommend!"
+      },
+      {
+        "rating": 4,
+        "comment": "Highly recommended!"
+      }
+    ]
+  },
+  {
+    "name": "Cricket Helmet",
+    "brand": "Fieldwork",
+    "category": "Sports & Fitness",
+    "price": 1599,
+    "mrp": 1999,
+    "stock": 46,
+    "images": [
+      "/products/cricket-helmet-0.webp",
+      "/products/cricket-helmet-1.webp",
+      "/products/cricket-helmet-2.webp"
+    ],
+    "specs": {
+      "Type": "cricket",
+      "Weight": "10 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "sports equipment",
+      "cricket"
+    ],
+    "description": "The Cricket Helmet is a protective headgear worn by cricket players, especially batsmen and wicketkeepers. It provides protection against fast bowling and bouncers.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 5,
+        "comment": "Great value for money!"
+      },
+      {
+        "rating": 4,
+        "comment": "Excellent quality!"
+      },
+      {
+        "rating": 4,
+        "comment": "Very pleased!"
+      }
+    ]
+  },
+  {
+    "name": "Baseball Glove",
+    "brand": "Fieldwork",
+    "category": "Sports & Fitness",
+    "price": 1399,
+    "mrp": 1999,
+    "stock": 0,
+    "images": [
+      "/products/baseball-glove-0.webp",
+      "/products/baseball-glove-1.webp",
+      "/products/baseball-glove-2.webp"
+    ],
+    "specs": {
+      "Type": "baseball",
+      "Weight": "1 kg",
+      "Return window": "7 days"
+    },
+    "tags": [
+      "sports equipment",
+      "baseball"
+    ],
+    "description": "The Baseball Glove is a protective glove worn by baseball players. It is designed to catch and field the baseball, providing players with comfort and control during the game.",
+    "warranty": "1 year",
+    "eco": [
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "sampleReviews": [
+      {
+        "rating": 1,
+        "comment": "Very unhappy with my purchase!"
+      },
+      {
+        "rating": 4,
+        "comment": "Great value for money!"
+      },
+      {
+        "rating": 3,
+        "comment": "Would not recommend!"
+      }
+    ]
+  },
+  {
+    "name": "Pride and Prejudice",
+    "brand": "Jane Austen",
+    "price": 349,
+    "mrp": 449,
+    "category": "Books",
+    "stock": 20,
+    "images": [
+      "/products/book-0.svg"
+    ],
+    "specs": {
+      "Format": "Paperback",
+      "Language": "English",
+      "Genre": "Classic fiction"
+    },
+    "tags": [
+      "fiction",
+      "classics"
+    ],
+    "description": "An English-language paperback edition of Pride and Prejudice by Jane Austen, with an easy-to-carry format for everyday reading.",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "warranty": "Print defects only",
+    "sampleReviews": []
+  },
+  {
+    "name": "The Time Machine",
+    "brand": "H. G. Wells",
+    "price": 249,
+    "mrp": 349,
+    "category": "Books",
+    "stock": 20,
+    "images": [
+      "/products/book-1.svg"
+    ],
+    "specs": {
+      "Format": "Paperback",
+      "Language": "English",
+      "Genre": "Classic fiction"
+    },
+    "tags": [
+      "fiction",
+      "classics"
+    ],
+    "description": "An English-language paperback edition of The Time Machine by H. G. Wells, with an easy-to-carry format for everyday reading.",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "warranty": "Print defects only",
+    "sampleReviews": []
+  },
+  {
+    "name": "The Secret Garden",
+    "brand": "Frances Hodgson Burnett",
+    "price": 299,
+    "mrp": 399,
+    "category": "Books",
+    "stock": 20,
+    "images": [
+      "/products/book-2.svg"
+    ],
+    "specs": {
+      "Format": "Paperback",
+      "Language": "English",
+      "Genre": "Classic fiction"
+    },
+    "tags": [
+      "fiction",
+      "classics"
+    ],
+    "description": "An English-language paperback edition of The Secret Garden by Frances Hodgson Burnett, with an easy-to-carry format for everyday reading.",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "warranty": "Print defects only",
+    "sampleReviews": []
+  },
+  {
+    "name": "Frankenstein",
+    "brand": "Mary Shelley",
+    "price": 399,
+    "mrp": 499,
+    "category": "Books",
+    "stock": 20,
+    "images": [
+      "/products/book-3.svg"
+    ],
+    "specs": {
+      "Format": "Paperback",
+      "Language": "English",
+      "Genre": "Classic fiction"
+    },
+    "tags": [
+      "fiction",
+      "classics"
+    ],
+    "description": "An English-language paperback edition of Frankenstein by Mary Shelley, with an easy-to-carry format for everyday reading.",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "warranty": "Print defects only",
+    "sampleReviews": []
+  },
+  {
+    "name": "A Study in Scarlet",
+    "brand": "Arthur Conan Doyle",
+    "price": 329,
+    "mrp": 429,
+    "category": "Books",
+    "stock": 20,
+    "images": [
+      "/products/book-4.svg"
+    ],
+    "specs": {
+      "Format": "Paperback",
+      "Language": "English",
+      "Genre": "Classic fiction"
+    },
+    "tags": [
+      "fiction",
+      "classics"
+    ],
+    "description": "An English-language paperback edition of A Study in Scarlet by Arthur Conan Doyle, with an easy-to-carry format for everyday reading.",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "warranty": "Print defects only",
+    "sampleReviews": []
+  },
+  {
+    "name": "Little Women",
+    "brand": "Louisa May Alcott",
+    "price": 449,
+    "mrp": 549,
+    "category": "Books",
+    "stock": 20,
+    "images": [
+      "/products/book-5.svg"
+    ],
+    "specs": {
+      "Format": "Paperback",
+      "Language": "English",
+      "Genre": "Classic fiction"
+    },
+    "tags": [
+      "fiction",
+      "classics"
+    ],
+    "description": "An English-language paperback edition of Little Women by Louisa May Alcott, with an easy-to-carry format for everyday reading.",
+    "eco": [
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    "warranty": "Print defects only",
+    "sampleReviews": []
+  }
+]
