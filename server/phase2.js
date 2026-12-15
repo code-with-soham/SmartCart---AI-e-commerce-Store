@@ -8,7 +8,7 @@ import {spending,forecast,budgetNotice} from './insights.js'
 import {fail} from './logic.js'
 const catalogue=()=>Product.find({archived:false}).populate('category').lean()
 export const activeCoupons=()=>Coupon.find({active:true,$or:[{expiresAt:null},{expiresAt:{$gt:new Date()}}]})
-const site=()=>new URL(process.env.WEBSITE_URL||process.env.APP_ORIGIN||'http://localhost:5173')
+const site=()=>new URL(process.env.WEBSITE_URL||process.env.APP_ORIGIN||(process.env.VERCEL_PROJECT_PRODUCTION_URL?'https://'+process.env.VERCEL_PROJECT_PRODUCTION_URL:'http://localhost:5173'))
 export function advanced(api,auth){
  const admin=(req,res,next)=>req.user.role==='admin'?next():fail('Administrator access required.',403)
  api.get('/discovery',async(req,res)=>{

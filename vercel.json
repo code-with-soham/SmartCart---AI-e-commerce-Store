@@ -1,0 +1,13 @@
+{
+  "framework": "vite",
+  "installCommand": "MONGOMS_DISABLE_POSTINSTALL=1 npm ci",
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "public/fonts/dm-sans-400.ttf"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "/api" },
+    { "source": "/((?!api/|assets/|fonts/|products/).*)", "destination": "/index.html" }
+  ]
+}
