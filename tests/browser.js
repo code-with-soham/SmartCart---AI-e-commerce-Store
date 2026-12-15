@@ -25,10 +25,33 @@ try{
    await page.screenshot({path:'.local/screenshots/home-'+width+'.png'})
  }
  console.log('PASS homepage at four viewport sizes and hero image loads')
+ await go('/shop')
+ await page.locator('.productphoto img').first().waitFor()
+ assert.equal(await page.locator('.card').count(),products.length)
+ await page.locator('.productphoto img').evaluateAll(images=>Promise.all(images.map(image=>{
+   image.loading='eager'
+   return image.decode()
+ })))
+ for (const width of [1440,1024,768,390,360]) {
+   await page.setViewportSize({width,height:800})
+   const overlaps=await page.locator('.card').evaluateAll(cards=>cards.flatMap(card=>{
+     const image=card.querySelector('img')
+     const rect=image.getBoundingClientRect()
+     const frame=card.querySelector('.productphoto').getBoundingClientRect()
+     const text=card.querySelector('.cardbody').getBoundingClientRect()
+     const fits=rect.height>0 && rect.width>0 && rect.top>=frame.top-1 &&
+       rect.left>=frame.left-1 && rect.right<=frame.right+1 &&
+       rect.bottom<=Math.min(frame.bottom,text.top)+1
+     return fits ? [] : [image.alt]
+   }))
+   assert.deepEqual(overlaps,[],'Product image overflow at '+width)
+ }
+ console.log('PASS all catalogue image bounds at five widths')
+ await go('/')
  await page.getByRole('button',{name:'Next promotion'}).click();await page.getByRole('heading',{name:'Find your stride.'}).waitFor()
  await page.getByRole('button',{name:'Toggle colour theme'}).click();assert.equal(await page.locator('html').getAttribute('data-theme'),'dark')
  await page.getByRole('button',{name:'Toggle colour theme'}).click()
- await page.getByLabel('Search products',{exact:true}).fill('AirPods Max');await page.getByLabel('Submit search').click();await page.locator('.card h3').first().waitFor()
+ await page.getByLabel('Search products',{exact:true}).fill('AirPods Max');await page.getByLabel('Submit search').click();await page.waitForURL('**/shop?search=*');await page.locator('.shoplayout .card h3').first().waitFor()
  assert.equal(await page.locator('.card').count(),1);await page.locator('.card h3').click();await page.getByRole('heading',{name:'Recorded price history'}).waitFor()
  await page.getByRole('button',{name:'Add to cart',exact:true}).click()
  await page.getByLabel('Email address').fill('customer@smartcart.local');await page.getByLabel('Password',{exact:true}).fill('LocalShopper!42');await page.getByRole('button',{name:'Sign in',exact:true}).click()
